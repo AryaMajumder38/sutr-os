@@ -1,0 +1,1 @@
+I built AI agents that run a clothing factory's orders over WhatsApp. A tailor reports a broken machine, and sutr moves the work to someone else.
